@@ -56,28 +56,34 @@ This project analyzes customer churn behavior in a telecom company using Python,
 ## 📸 Project Visuals
 
 ### Monthly Charges vs Churn
-![Charges vs Churn](images/charges_vs_churn.png)
+<img width="2100" height="1200" alt="charges_vs_churn" src="https://github.com/user-attachments/assets/b478573f-bef5-49bd-bcf5-74dcd3e1de51" />
+
 
 ### Churn by Contract Type
-![Contract Churn](images/churn_by_contract.png)
+<img width="2100" height="1200" alt="churn_by_contract" src="https://github.com/user-attachments/assets/da6dae5b-bcc1-4225-b9cf-e7816a327dfa" />
+
 
 ### Churn by Tenure
-![Tenure Churn](images/churn_by_tenure.png)
+<img width="2100" height="1200" alt="churn_by_tenure" src="https://github.com/user-attachments/assets/b6aa5661-c7c4-478d-b2f3-901344fe75a6" />
+
+
 
 ### Customer Distribution
-![Churn Distribution](images/churn_distribution.png)
+<img width="1800" height="1200" alt="churn_distribution" src="https://github.com/user-attachments/assets/929bd5dc-2cff-4dd4-8649-65bbca8a713e" />
+
+
 
 ### Correlation Heatmap
-![Correlation](images/correlation_heatmap.png)
+<img width="2400" height="1500" alt="correlation_heatmap" src="https://github.com/user-attachments/assets/775301c1-8b55-4903-a934-daeef1c3f44b" />
 
-### Revenue Loss
-![Revenue Loss](images/revenue_lost_due_to_churn.png)
+
 
 ---
 
 ## 📊 Power BI Dashboard
 - Interactive dashboard with KPIs and filters
 - Includes churn rate, revenue loss, tenure segmentation
+<img width="1918" height="931" alt="image" src="https://github.com/user-attachments/assets/a68e9299-2c46-41e1-bfe8-894dd58e32e3" />
 
 ---
 
@@ -90,4 +96,3 @@ This project analyzes customer churn behavior in a telecom company using Python,
 
 ---
 
-## 📂 Repository Structure
